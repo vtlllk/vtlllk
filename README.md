@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img alt="Vitalii Perozhak, full-stack engineer" src="./assets/header-light.svg" width="100%">
+  <img alt="Vitalii Perozhak, AI engineer. I build web, mobile and backend products with AI." src="./assets/header-light.svg" width="100%">
 </picture>
 
 <br>
@@ -23,7 +23,7 @@ Building multi-platform SaaS products: web, mobile, and the services behind them
 - **End-to-end ownership.** From schema to UI to production.
 - **Type safety.** One source of truth across every layer.
 - **Reliable by design.** Background jobs, retries and monitoring from day one.
-- **AI-assisted.** LLMs in my daily workflow, and in products where they help.
+- **Built with AI.** Coding agents in my daily workflow, with every change reviewed.
 
 ### Get in touch
 
