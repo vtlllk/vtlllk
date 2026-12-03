@@ -27,4 +27,4 @@ Building multi-platform SaaS products: web, mobile, and the services behind them
 
 ### Get in touch
 
-<a href="https://www.linkedin.com/in/vtlk/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-dark.svg"><img alt="LinkedIn" src="./assets/linkedin-light.svg" height="40"></picture></a>&nbsp;&nbsp;<a href="https://t.me/vtlllk"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/telegram-dark.svg"><img alt="Telegram" src="./assets/telegram-light.svg" height="40"></picture></a>
+<a href="https://vtlllk.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/website-dark.svg"><img alt="Website" src="./assets/website-light.svg" height="40"></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/vtlk/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-dark.svg"><img alt="LinkedIn" src="./assets/linkedin-light.svg" height="40"></picture></a>&nbsp;&nbsp;<a href="https://t.me/vtlllk"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/telegram-dark.svg"><img alt="Telegram" src="./assets/telegram-light.svg" height="40"></picture></a>
