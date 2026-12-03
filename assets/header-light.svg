@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" fill="none">
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.5" fill="#d0d7de"/>
+    </pattern>
+    <radialGradient id="fade" cx="1" cy="0.2" r="0.75">
+      <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="dotmask"><rect width="1280" height="320" fill="url(#fade)"/></mask>
+    <radialGradient id="glow" cx="0.92" cy="0" r="0.6">
+      <stop offset="0" stop-color="#6e7bff" stop-opacity="0.18"/>
+      <stop offset="0.5" stop-color="#3b82f6" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5b5fef"/>
+      <stop offset="1" stop-color="#2f81f7"/>
+    </linearGradient>
+    <clipPath id="card"><rect x="1" y="1" width="1278" height="318" rx="16"/></clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      .cursor { animation: blink 1.1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1280" height="320" fill="#ffffff"/>
+    <rect width="1280" height="320" fill="url(#glow)"/>
+    <rect width="1280" height="320" fill="url(#dots)" mask="url(#dotmask)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="16" stroke="#d0d7de"/>
+
+  <!-- label -->
+  <circle cx="72" cy="72" r="6" fill="url(#accent)"/>
+  <text x="90" y="78" class="mono" font-size="18" fill="#59636e" letter-spacing="0.5">~/vtlllk</text>
+  <rect x="182" y="62" width="10" height="21" rx="1" fill="#5b5fef" class="cursor"/>
+
+  <!-- name + role -->
+  <text x="64" y="166" class="sans" font-size="64" font-weight="650" fill="#1f2328" letter-spacing="-1.5">Vitalii Perozhak</text>
+  <text x="66" y="210" class="sans" font-size="26" fill="#59636e" letter-spacing="-0.2">Full-stack engineer. Web, mobile, and the systems behind them.</text>
+
+  <!-- footer row -->
+  <line x1="64" y1="246" x2="1216" y2="246" stroke="#eaeef2"/>
+  <text x="64" y="281" class="mono" font-size="19" fill="#818b98" letter-spacing="0.4">TypeScript  ·  Next.js  ·  React Native  ·  Node.js  ·  PostgreSQL</text>
+  <text x="1216" y="281" text-anchor="end" class="mono" font-size="19" fill="#818b98" letter-spacing="0.4">Lviv, Ukraine  ·  UTC+2</text>
+</svg>

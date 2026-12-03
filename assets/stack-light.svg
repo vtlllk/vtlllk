@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="448" viewBox="0 0 1080 448" fill="none">
+<defs>
+<radialGradient id="g" cx="0" cy="1" r="0.7"><stop offset="0" stop-color="#5b5fef" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+<linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b5fef"/><stop offset="1" stop-color="#2f81f7"/></linearGradient>
+<clipPath id="k"><rect x="1" y="1" width="1078" height="446" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#k)"><rect width="1080" height="448" fill="#ffffff"/><rect width="1080" height="448" fill="url(#g)"/></g>
+<rect x="0.5" y="0.5" width="1079" height="447" rx="16" stroke="#d0d7de"/>
+<rect x="40" y="60.0" width="8" height="8" rx="2" fill="url(#a)"/>
+<text x="60" y="69.0" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.2" fill="#59636e">LANGUAGES</text>
+<rect x="200.0" y="44" width="126.5" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="263.2" y="69.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">TypeScript</text>
+<rect x="336.5" y="44" width="126.5" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="399.8" y="69.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">JavaScript</text>
+<rect x="473.0" y="44" width="97.5" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="521.8" y="69.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">Node.js</text>
+<rect x="580.5" y="44" width="59.0" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="610.0" y="69.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">SQL</text>
+<rect x="40" y="114.0" width="8" height="8" rx="2" fill="url(#a)"/>
+<text x="60" y="123.0" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.2" fill="#59636e">WEB</text>
+<rect x="200.0" y="98" width="78.2" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="239.1" y="123.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">React</text>
+<rect x="288.2" y="98" width="97.5" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="337.0" y="123.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">Next.js</text>
+<rect x="395.8" y="98" width="145.8" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="468.7" y="123.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">Tailwind CSS</text>
+<rect x="551.6" y="98" width="107.2" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="605.2" y="123.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">Radix UI</text>
+<rect x="668.8" y="98" width="165.1" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="751.4" y="123.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">TanStack Query</text>
+<rect x="843.9" y="98" width="174.8" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="931.3" y="123.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">React Hook Form</text>
+<rect x="40" y="168.0" width="8" height="8" rx="2" fill="url(#a)"/>
+<text x="60" y="177.0" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.2" fill="#59636e">MOBILE</text>
+<rect x="200.0" y="152" width="145.8" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="272.9" y="177.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">React Native</text>
+<rect x="355.8" y="152" width="68.6" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="390.1" y="177.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">Expo</text>
+<rect x="434.4" y="152" width="59.0" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="463.9" y="177.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">EAS</text>
+<rect x="503.3" y="152" width="126.5" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="566.6" y="177.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">Reanimated</text>
+<rect x="639.8" y="152" width="107.2" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="693.4" y="177.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">Firebase</text>
+<rect x="40" y="222.0" width="8" height="8" rx="2" fill="url(#a)"/>
+<text x="60" y="231.0" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.2" fill="#59636e">API</text>
+<rect x="200.0" y="206" width="97.5" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="248.8" y="231.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">Express</text>
+<rect x="307.6" y="206" width="68.6" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="341.9" y="231.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">tRPC</text>
+<rect x="386.1" y="206" width="59.0" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="415.6" y="231.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">Zod</text>
+<rect x="455.1" y="206" width="116.9" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="513.5" y="231.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">Socket.IO</text>
+<rect x="581.9" y="206" width="136.2" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="650.0" y="231.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">Better Auth</text>
+<rect x="728.1" y="206" width="174.8" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="815.5" y="231.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">REST &amp; webhooks</text>
+<rect x="40" y="276.0" width="8" height="8" rx="2" fill="url(#a)"/>
+<text x="60" y="285.0" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.2" fill="#59636e">DATA</text>
+<rect x="200.0" y="260" width="126.5" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="263.2" y="285.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">PostgreSQL</text>
+<rect x="336.5" y="260" width="87.9" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="380.4" y="285.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">Prisma</text>
+<rect x="434.4" y="260" width="78.2" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="473.5" y="285.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">Redis</text>
+<rect x="522.6" y="260" width="87.9" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="566.6" y="285.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">BullMQ</text>
+<rect x="620.5" y="260" width="116.9" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="679.0" y="285.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">Typesense</text>
+<rect x="40" y="330.0" width="8" height="8" rx="2" fill="url(#a)"/>
+<text x="60" y="339.0" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.2" fill="#59636e">INFRA</text>
+<rect x="200.0" y="314" width="87.9" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="243.9" y="339.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">Render</text>
+<rect x="297.9" y="314" width="87.9" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="341.8" y="339.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">Docker</text>
+<rect x="395.8" y="314" width="87.9" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="439.7" y="339.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">AWS S3</text>
+<rect x="493.7" y="314" width="165.1" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="576.2" y="339.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">GitHub Actions</text>
+<rect x="668.8" y="314" width="87.9" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="712.8" y="339.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">Sentry</text>
+<rect x="766.7" y="314" width="116.9" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="825.1" y="339.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">Turborepo</text>
+<rect x="40" y="384.0" width="8" height="8" rx="2" fill="url(#a)"/>
+<text x="60" y="393.0" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.2" fill="#59636e">INTEGRATIONS</text>
+<rect x="200.0" y="368" width="87.9" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="243.9" y="393.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">Stripe</text>
+<rect x="297.9" y="368" width="87.9" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="341.8" y="393.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">Paddle</text>
+<rect x="395.8" y="368" width="87.9" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="439.7" y="393.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">Twilio</text>
+<rect x="493.7" y="368" width="136.2" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="561.8" y="393.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">Stream Chat</text>
+<rect x="639.8" y="368" width="126.5" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="703.1" y="393.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">QuickBooks</text>
+<rect x="776.3" y="368" width="107.2" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="829.9" y="393.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">Telegram</text>
+<rect x="893.5" y="368" width="126.5" height="40" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="956.8" y="393.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="16" fill="#1f2328">Claude API</text>
+</svg>
